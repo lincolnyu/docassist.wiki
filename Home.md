@@ -1,0 +1,3 @@
+This is a project of a set of console applications written purely in C# that help user organise files and folders on local Windows machine and may potentially become a groundwork for future projects that require these functionalities. It's designed to allow the user to customise the behaviour of the enumeration process by compiling C# source code the user writes as scripts so it can suit any needs the user may have.
+
+Sample projects and scripts will be present in the project or downloads area for reference as to how to use the code.
